@@ -86,6 +86,7 @@ backToTop.addEventListener("click", (event) => {
 
 termsForm.addEventListener("submit", (event) => {
   event.preventDefault();
+  document.body.classList.remove("terms-active");
   document.querySelector("#terms").hidden = true;
   document.querySelector("#shop").hidden = false;
   const title = document.querySelector("#title");

@@ -134,11 +134,16 @@ dialog .links { margin-top: 16px; }
 
 body { isolation: isolate; background: #020b1a; }
 .space-scene { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
-.space-backdrop {
-  position: absolute;
-  inset: -4%;
-  background: linear-gradient(#020b1a55, #020b1aaa), url("space-background.png") center / cover;
-  animation: cosmic-drift 35s ease-in-out infinite alternate;
+#cosmos { display: block; width: 100%; height: 100%; }
+body.terms-active {
+  background: #020b1a url("space-background.png") center / cover fixed no-repeat;
+}
+.terms-active .space-scene, .terms-active #motion-toggle { display: none; }
+.terms-active .terms-screen {
+  background: #07172de8;
+  border: 0;
+  padding: 28px;
+  margin-block: 30px;
 }
 #moving-stars { position: absolute; inset: 0; }
 .moving-star {
@@ -146,13 +151,6 @@ body { isolation: isolate; background: #020b1a; }
   background: #bce7ff; box-shadow: 0 0 7px #79c7ff;
   animation: star-drift 10s ease-in-out infinite alternate;
 }
-.planet {
-  position: absolute; border-radius: 50%; background-image: url("space-background.png");
-  box-shadow: inset -16px -10px 22px #000c, 0 0 24px #418cff77;
-  animation: planet-float 19s ease-in-out infinite alternate;
-}
-.planet-one { width: 130px; height: 130px; right: 3%; top: 17%; background-size: 700%; background-position: 98% 18%; }
-.planet-two { width: 70px; height: 70px; left: 2%; top: 65%; background-size: 750%; background-position: 2% 84%; animation-delay: -9s; }
 .comet {
   position: absolute; width: 150px; height: 2px; left: 80%; top: 4%;
   background: linear-gradient(90deg, transparent, #9ddfff, #fff);
@@ -181,9 +179,7 @@ button:not(:disabled):active, .primary-action:active { transform: translateY(1px
 .motion-paused .space-scene * { animation-play-state: paused; }
 .motion-paused *, .motion-paused *::before { transition: none !important; }
 .motion-paused .product-card:hover, .motion-paused button:hover, .motion-paused .primary-action:hover { transform: none; }
-@keyframes cosmic-drift { to { transform: translate3d(1%, 1%, 0) scale(1.035); } }
 @keyframes star-drift { from { opacity: .3; transform: translateY(0); } to { opacity: 1; transform: translate(14px, -20px); } }
-@keyframes planet-float { to { transform: translate(14px, -35px) rotate(12deg); } }
 @keyframes comet-flight {
   0%, 75% { opacity: 0; transform: translate(160px, -100px) rotate(-35deg); }
   78% { opacity: 1; }
@@ -191,6 +187,5 @@ button:not(:disabled):active, .primary-action:active { transform: translateY(1px
 }
 @media (max-width: 480px) {
   .terms-screen { padding: 18px; }
-  .planet-one { width: 75px; height: 75px; }
   .intro { padding-block: 40px; }
 }
