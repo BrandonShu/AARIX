@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aarix website</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <div class="space-scene" aria-hidden="true">
+    <div class="space-backdrop"></div>
+    <div id="moving-stars"></div>
+    <div class="planet planet-one"></div>
+    <div class="planet planet-two"></div>
+    <div class="comet comet-one"></div>
+    <div class="comet comet-two"></div>
+  </div>
+  <button id="motion-toggle" type="button" aria-pressed="false">Pause animation</button>
+  <section class="terms-screen wrap" id="terms" aria-labelledby="terms-title">
+    <h1 id="terms-title">Aarix</h1>
+    <h2>Shopping terms</h2>
+    <form id="terms-form">
+      <p><strong>Safe use.</strong> Plushies and squishies are not food. Do not chew, swallow, or eat them. Stop using a damaged toy or one with loose parts.</p>
+      <p><strong>Age guidance.</strong> Aarix toys are intended for ages 3 and up. Follow the age rating and warnings on each product. Keep small parts and products labeled 3+ away from children under 3. Supervise children during play as appropriate.</p>
+      <p><strong>Orders and payment.</strong> Checkout sends an order request to Aarix. It does not charge you. Aarix can confirm availability, payment, and delivery details by email.</p>
+      <p><strong>Prices and availability.</strong> The cart shows the listed item prices. Before payment, Aarix will confirm availability and the final total, including any applicable taxes or delivery charges. Review those details before paying.</p>
+      <p><strong>Changes and cancellations.</strong> Contact Aarix promptly if you need to correct or cancel a request. Include the email address used for checkout and the items you requested.</p>
+      <p><strong>Order accuracy.</strong> Do not edit the prefilled items, quantities, prices, or total on the hosted order form. If these details are altered, Aarix reserves the right to decline the order. To make changes, return to the Aarix cart and open a new order form.</p>
+      <p><strong>Delivery and delays.</strong> Check your delivery details when Aarix confirms your order. If Aarix cannot ship by the agreed date, Aarix will contact you with a revised estimate and explain your options to accept the delay or cancel for a refund.</p>
+      <p><strong>Refunds.</strong> Purchases are final except where required by law. Contact Aarix if an item arrives damaged, defective, or different from what you ordered. These terms do not limit your statutory rights.</p>
+      <p><strong>Order information.</strong> Checkout opens a form hosted by FormSubmit with your order details filled in. Enter your first name and email address there. FormSubmit shares that information and your order details with Aarix so we can respond to your request. Do not enter payment card details.</p>
+      <p><strong>Ordering for a child.</strong> A parent or guardian should submit the request using their own contact details. Do not enter a child's contact information.</p>
+      <p><strong>Questions and privacy requests.</strong> Email <a href="mailto:pingpongman2023@gmail.com">pingpongman2023@gmail.com</a> for order help or to ask about correcting or deleting your order information.</p>
+      <label><input type="checkbox" required> I understand and accept the shopping terms.</label>
+      <button class="primary-action" type="submit">Accept and shop</button>
+    </form>
+    <noscript>JavaScript is required to enter the shop.</noscript>
+  </section>
+  <div id="shop" hidden>
+  <header class="header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="#top">Aarix<span>.</span></a>
+      <div class="links"><a href="#catalog">Browse store page</a><a class="total-link" href="#order">View total</a></div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">Aarix<span>.</span></h1>
+      <p>Toys. pencils. bracelets. and more</p>
+    </section>
+    <section id="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-head">
+        <h2 id="catalog-title">Browse store page</h2>
+        <nav class="links category-links" aria-label="Product categories">
+          <a href="#squishies">Squishies</a><a href="#clickers">Clickers</a><a href="#stationery">Stationery</a><a href="#spinners">Spinners</a>
+        </nav>
+      </div>
+      <div class="catalog-search">
+        <label for="product-search">Search products</label>
+        <input id="product-search" type="search" placeholder="Enter a product name" autocomplete="off">
+        <p id="search-status" role="status"></p>
+      </div>
+      <section class="category" id="squishies" aria-labelledby="squishies-title">
+        <h3 id="squishies-title">Squishies</h3>
+        <div class="products">
+          <article class="product-card" data-name="Orbit Planet" data-price="4.00">
+            <div class="product-image" style="--x: 0%; --y: 0%" role="img" aria-label="Orbit Planet product mockup"></div>
+            <div class="product-info">
+              <h4>Orbit Planet</h4>
+              <p class="price">$4.00</p>
+              <div class="quantity">
+                <button class="qty-btn" type="button" data-action="decrease" aria-label="Remove one Orbit Planet">−</button>
+                <output class="qty-count" aria-label="Orbit Planet quantity">0</output>
+                <button class="qty-btn" type="button" data-action="increase" aria-label="Add one Orbit Planet">+</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-name="Solar Star" data-price="3.50">
+            <div class="product-image" style="--x: 50%; --y: 0%" role="img" aria-label="Solar Star product mockup"></div>
+            <div class="product-info">
+              <h4>Solar Star</h4>
+              <p class="price">$3.50</p>
+              <div class="quantity">
+                <button class="qty-btn" type="button" data-action="decrease" aria-label="Remove one Solar Star">−</button>
+                <output class="qty-count" aria-label="Solar Star quantity">0</output>
+                <button class="qty-btn" type="button" data-action="increase" aria-label="Add one Solar Star">+</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-name="Comet Rocket" data-price="4.50">
+            <div class="product-image" style="--x: 100%; --y: 0%" role="img" aria-label="Comet Rocket product mockup"></div>
+            <div class="product-info">
+              <h4>Comet Rocket</h4>
+              <p class="price">$4.50</p>
+              <div class="quantity">
+                <button class="qty-btn" type="button" data-action="decrease" aria-label="Remove one Comet Rocket">−</button>
+                <output class="qty-count" aria-label="Comet Rocket quantity">0</output>
+                <button class="qty-btn" type="button" data-action="increase" aria-label="Add one Comet Rocket">+</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-name="Moonwalker" data-price="5.00">
+            <div class="product-image" style="--x: 0%; --y: 50%" role="img" aria-label="Moonwalker product mockup"></div>
+            <div class="product-info">
+              <h4>Moonwalker</h4>
+              <p class="price">$5.00</p>
+              <div class="quantity">
+                <button class="qty-btn" type="button" data-action="decrease" aria-label="Remove one Moonwalker">−</button>
+                <output class="qty-count" aria-label="Moonwalker quantity">0</output>
+                <button class="qty-btn" type="button" data-action="increase" aria-label="Add one Moonwalker">+</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="category" id="clickers" aria-labelledby="clickers-title">
+        <h3 id="clickers-title">Clickers</h3>
+        <div class="products">
+          <article class="product-card" data-name="Ignition Clicker" data-price="3.00">
+            <div class="product-image" style="--x: 50%; --y: 50%" role="img" aria-label="Ignition Clicker product mockup"></div>
+            <div class="product-info">
+              <h4>Ignition Clicker</h4>
+              <p class="price">$3.00</p>
+              <div class="quantity">
+                <button class="qty-btn" type="button" data-action="decrease" aria-label="Remove one Ignition Clicker">−</button>
+                <output class="qty-count" aria-label="Ignition Clicker quantity">0</output>
+                <button class="qty-btn" type="button" data-action="increase" aria-label="Add one Ignition Clicker">+</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-name="Twin Orbit Clicker" data-price="4.00">
+            <div class="product-image" style="--x: 100%; --y: 50%" role="img" aria-label="Twin Orbit Clicker product mockup"></div>
+            <div class="product-info">
+              <h4>Twin Orbit Clicker</h4>
+              <p class="price">$4.00</p>
+              <div class="quantity">
+                <button class="qty-btn" type="button" data-action="decrease" aria-label="Remove one Twin Orbit Clicker">−</button>
+                <output class="qty-count" aria-label="Twin Orbit Clicker quantity">0</output>
+                <button class="qty-btn" type="button" data-action="increase" aria-label="Add one Twin Orbit Clicker">+</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-name="Triple Pulse Clicker" data-price="5.00">
+            <div class="product-image" style="--x: 0%; --y: 100%" role="img" aria-label="Triple Pulse Clicker product mockup"></div>
+            <div class="product-info">
+              <h4>Triple Pulse Clicker</h4>
+              <p class="price">$5.00</p>
+              <div class="quantity">
+                <button class="qty-btn" type="button" data-action="decrease" aria-label="Remove one Triple Pulse Clicker">−</button>
+                <output class="qty-count" aria-label="Triple Pulse Clicker quantity">0</output>
+                <button class="qty-btn" type="button" data-action="increase" aria-label="Add one Triple Pulse Clicker">+</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="category" id="stationery" aria-labelledby="stationery-title">
+        <h3 id="stationery-title">Stationery</h3>
+        <div class="products">
+          <article class="product-card" data-name="Flight Deck Pen" data-price="2.50">
+            <div class="product-image" style="--x: 50%; --y: 100%" role="img" aria-label="Flight Deck Pen product mockup"></div>
+            <div class="product-info">
+              <h4>Flight Deck Pen</h4>
+              <p class="price">$2.50</p>
+              <div class="quantity">
+                <button class="qty-btn" type="button" data-action="decrease" aria-label="Remove one Flight Deck Pen">−</button>
+                <output class="qty-count" aria-label="Flight Deck Pen quantity">0</output>
+                <button class="qty-btn" type="button" data-action="increase" aria-label="Add one Flight Deck Pen">+</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="category" id="spinners" aria-labelledby="spinners-title">
+        <h3 id="spinners-title">Fidget Spinners</h3>
+        <div class="products">
+          <article class="product-card" data-name="Solar Spin" data-price="4.50">
+            <div class="product-image" style="--x: 100%; --y: 100%" role="img" aria-label="Solar Spin product mockup"></div>
+            <div class="product-info">
+              <h4>Solar Spin</h4>
+              <p class="price">$4.50</p>
+              <div class="quantity">
+                <button class="qty-btn" type="button" data-action="decrease" aria-label="Remove one Solar Spin">−</button>
+                <output class="qty-count" aria-label="Solar Spin quantity">0</output>
+                <button class="qty-btn" type="button" data-action="increase" aria-label="Add one Solar Spin">+</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+    <section class="details" id="order" aria-labelledby="order-title">
+      <div><h2 id="order-title">Your order</h2><p>Submit your order by email.</p></div>
+      <div class="receipt">
+        <div aria-live="polite">
+          <ul id="order-list"><li>No items selected yet.</li></ul>
+          <p class="total-row"><span>Total</span><strong id="total-price">$0.00</strong></p>
+        </div>
+        <div class="links">
+          <button id="clear-order" type="button" disabled>Clear selection</button>
+          <button class="primary-action" id="checkout" type="button" disabled>Checkout</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Aarix</span></footer>
+  <a class="back-to-top" href="#title" aria-label="Back to top" title="Back to top" hidden>&uarr;</a>
+  <dialog id="checkout-dialog" aria-labelledby="checkout-title">
+    <h2 id="checkout-title">Confirm your order</h2>
+    <ul id="checkout-items"></ul>
+    <p class="total-row"><span>Total</span><strong id="checkout-total"></strong></p>
+    <p>You'll be taken to the FormSubmit order form. Enter your first name and email address there, then submit your order.</p>
+    <p><strong>Leave the prefilled order details unchanged.</strong> Aarix may decline orders with altered items, quantities, prices, or totals. To make changes, cancel and update your cart first.</p>
+    <div class="links">
+      <button id="cancel-checkout" type="button">Cancel</button>
+      <a class="primary-action" id="hosted-checkout">Continue to order form</a>
+    </div>
+  </dialog>
+  </div>
+</body>
+</html>
